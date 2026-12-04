@@ -14,7 +14,7 @@ dependencies:
   print_bluetooth_thermal: ^1.1.6
   permission_handler: ^11.3.1
   wakelock_plus: ^1.2.8
-  flutter_ringtone_player: ^4.0.0
+  audioplayers: ^6.1.0
 
 dev_dependencies:
   flutter_test:
