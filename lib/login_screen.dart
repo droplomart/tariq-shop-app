@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import 'core.dart';
 import 'home_screen.dart';
+import 'push.dart';
 
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});
@@ -36,6 +37,7 @@ class _LoginScreenState extends State<LoginScreen> {
       final d = toMap(await Api.post(
           'login', {'email': email.text.trim(), 'password': pass.text}));
       await Api.saveToken(toS(d['token']));
+      Push.register(); // turn on new-order notifications for this phone
       if (!mounted) return;
       Navigator.pushReplacement(
           context, MaterialPageRoute(builder: (_) => const HomeScreen()));
