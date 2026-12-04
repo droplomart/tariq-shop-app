@@ -30,7 +30,7 @@ flutter:
 flutter_launcher_icons:
   android: true
   ios: false
-  image_path: "assets/shop-icon.png"
+  image_path: "shop-icon.png"
   adaptive_icon_background: "#EA580C"
-  adaptive_icon_foreground: "assets/shop-fg.png"
+  adaptive_icon_foreground: "shop-fg.png"
   min_sdk_android: 23
