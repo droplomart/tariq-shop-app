@@ -4,11 +4,16 @@ import 'core.dart';
 import 'home_screen.dart';
 import 'login_screen.dart';
 import 'printer.dart';
+import 'push.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await Api.loadToken();
   await PrinterService.instance.load();
+
+  // Notifications (Firebase)
+  await Push.init();
+  if (Api.token != null) Push.register();
 
   // Session expired -> back to login
   Api.onUnauthorized = () {
@@ -30,6 +35,7 @@ class ShopApp extends StatelessWidget {
     return MaterialApp(
       title: 'THG Shop',
       navigatorKey: navigatorKey,
+      scaffoldMessengerKey: messengerKey,
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         useMaterial3: true,
