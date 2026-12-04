@@ -2,7 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:flutter_ringtone_player/flutter_ringtone_player.dart';
+import 'sound.dart';
 import 'package:wakelock_plus/wakelock_plus.dart';
 
 import 'core.dart';
