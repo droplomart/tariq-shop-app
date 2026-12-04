@@ -1,0 +1,24 @@
+name: tariq_shop
+description: Tariq Hussan Grocery - shop order printer app
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  shared_preferences: ^2.3.2
+  print_bluetooth_thermal: ^1.1.6
+  permission_handler: ^11.3.1
+  wakelock_plus: ^1.2.8
+  flutter_ringtone_player: ^4.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
