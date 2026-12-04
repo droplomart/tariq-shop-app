@@ -52,7 +52,7 @@ class _HomeScreenState extends State<HomeScreen> {
   void _ring() {
     lastRing = DateTime.now();
     try {
-      FlutterRingtonePlayer().playNotification();
+      playBeep();
     } catch (_) {}
     HapticFeedback.vibrate();
   }
